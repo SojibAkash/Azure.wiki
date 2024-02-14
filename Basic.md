@@ -16,6 +16,16 @@ It helps the organizations in building, testing, deploying, and managing applica
 **Application services:** It includes services, which help us to build and operate our application, like the Azure Active Directory, Service Bus for connecting distributed systems, HDInsight for processing big data, the Azure Scheduler, and the Azure Media Services.
 
 **Network services: **It helps you to connect with the cloud and on-premises infrastructure, which includes Virtual Networks, Azure Content Delivery Network, and the Azure Traffic Manager.
+ 
+                                                              ### ### ** Azure Certification**
+
+**Azure Administrator:** Those who implement, monitor, and maintain Microsoft Azure solutions, including major services.
+
+**Azure Developer:** Those who design, build, test, and maintain cloud solutions, such as applications and services, partnering with cloud solution architects, cloud DBAs, cloud administrators, and clients to implement these solutions.
+
+**Azure Solution Architect:** Those who have expertise in compute, network, storage, and security so that they can design the solutions that run on Azure.
+
+
 
 
 
